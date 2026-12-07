@@ -1,4 +1,4 @@
-# Menú QR — Menús digitales y pedidos para restaurantes
+# Taply — Menús digitales y pedidos para restaurantes
 
 > 🔒 **El código es privado** porque es un producto comercial. Para procesos de selección puedo
 > dar acceso de lectura al repositorio o mostrarlo en una llamada: escribime (ver
@@ -15,7 +15,7 @@ real**.
 </p>
 -->
 
-**Demo:** _(agregar link)_
+**Sitio en vivo:** [taply.pro](https://taply.pro/)
 
 ## Funcionalidades
 
